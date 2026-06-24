@@ -1,0 +1,20 @@
+S001|Java|Programming|Python;Kotlin;Spring Boot
+S002|Python|Programming|Java;R;Django;Flask
+S003|DSA|Computer Science|Algorithms;Data Structures
+S004|SQL|Database|NoSQL;MongoDB;PostgreSQL
+S005|Machine Learning|AI/ML|Deep Learning;AI;TensorFlow;Scikit-learn
+S006|AWS|Cloud|Azure;GCP;Docker;Kubernetes
+S007|React|Frontend|JavaScript;Angular;Vue.js;TypeScript
+S008|Spring Boot|Backend|Java;Microservices;REST API
+S009|Docker|DevOps|Kubernetes;Linux;CI/CD
+S010|Python|Data Science|Pandas;NumPy;Matplotlib;R
+S011|Deep Learning|AI/ML|Neural Networks;PyTorch;TensorFlow;NLP
+S012|JavaScript|Frontend|TypeScript;Node.js;React;HTML;CSS
+S013|Spark|Big Data|Hadoop;Kafka;Scala;Python
+S014|Kubernetes|DevOps|Docker;Helm;AWS;Microservices
+S015|NLP|AI/ML|Python;Deep Learning;BERT;Transformers
+S016|TypeScript|Programming|JavaScript;Angular;React
+S017|Node.js|Backend|JavaScript;Express;REST API
+S018|Microservices|Architecture|Spring Boot;Docker;Kubernetes;Java
+S019|Algorithms|Computer Science|DSA;Dynamic Programming;Greedy
+S020|Data Structures|Computer Science|DSA;Algorithms;Trees;Graphs

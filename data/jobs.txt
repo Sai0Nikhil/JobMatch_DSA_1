@@ -1,0 +1,10 @@
+J001|E001|Software Engineer|TechCorp Solutions|Java;DSA;Spring Boot;SQL|70000|100000|Hyderabad|2026-06-01
+J002|E002|Data Scientist|DataInc Analytics|Python;Machine Learning;SQL;Pandas|80000|120000|Bangalore|2026-06-05
+J003|E003|Frontend Developer|WebSolutions Ltd|JavaScript;React;TypeScript;CSS|55000|80000|Chennai|2026-06-10
+J004|E004|Cloud Engineer|CloudBase Systems|AWS;Docker;Kubernetes;Linux|90000|130000|Pune|2026-06-12
+J005|E005|AI Engineer|AIVentures Pvt Ltd|Python;Deep Learning;NLP;PyTorch|85000|125000|Hyderabad|2026-06-15
+J006|E001|Java Backend Developer|TechCorp Solutions|Java;Spring Boot;Microservices;SQL;DSA|75000|110000|Hyderabad|2026-06-18
+J007|E002|ML Engineer|DataInc Analytics|Python;Machine Learning;TensorFlow;SQL|88000|130000|Bangalore|2026-06-20
+J008|E003|Full Stack Developer|WebSolutions Ltd|Java;JavaScript;React;Node.js;SQL|65000|95000|Remote|2026-06-22
+J009|E004|DevOps Engineer|CloudBase Systems|Docker;Kubernetes;AWS;Linux;Python|92000|140000|Pune|2026-06-23
+J010|E005|Data Engineer|AIVentures Pvt Ltd|Python;Spark;SQL;AWS;Hadoop|82000|118000|Bangalore|2026-06-24

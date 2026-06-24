@@ -1,0 +1,10 @@
+C001|Alice Johnson|alice@email.com|Java;Python;DSA;SQL;Spring Boot|3|80000
+C002|Bob Smith|bob@email.com|C++;Algorithms;Machine Learning;Python;TensorFlow|5|95000
+C003|Charlie Das|charlie@email.com|Java;JavaScript;React;Node.js;SQL|2|65000
+C004|Diana Patel|diana@email.com|Python;Data Science;Pandas;NumPy;SQL;Tableau|4|90000
+C005|Ethan Roy|ethan@email.com|Cloud;AWS;Docker;Kubernetes;Linux|6|110000
+C006|Fatima Sheikh|fatima@email.com|AI;Deep Learning;Python;PyTorch;NLP|3|85000
+C007|Ganesh Verma|ganesh@email.com|Java;DSA;Spring Boot;Microservices;SQL|4|88000
+C008|Harini Nair|harini@email.com|JavaScript;React;TypeScript;CSS;HTML|2|60000
+C009|Ivan Mehta|ivan@email.com|Python;Machine Learning;Scikit-learn;SQL;R|3|78000
+C010|Jaya Reddy|jaya@email.com|Java;Python;DSA;AWS;Spark;SQL|7|120000

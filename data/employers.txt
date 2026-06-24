@@ -1,0 +1,5 @@
+E001|Rajesh Kumar|TechCorp Solutions|hr@techcorp.com|Software
+E002|Priya Nair|DataInc Analytics|recruit@datainc.com|Data Science
+E003|Arun Sharma|WebSolutions Ltd|jobs@websolutions.com|Web Development
+E004|Meena Iyer|CloudBase Systems|hr@cloudbase.com|Cloud Computing
+E005|Vikram Reddy|AIVentures Pvt Ltd|talent@aiventures.com|Artificial Intelligence
