@@ -15,7 +15,7 @@ import java.util.*;
  *   Segment Tree -> Salary analytics (range sum, range min/max, salary updates).
  *   Fenwick Tree -> Application count tracking and prefix sum analytics.
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class MultiWayTrees {
 

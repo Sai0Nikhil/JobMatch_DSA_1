@@ -12,7 +12,7 @@ import java.util.*;
  *   BST  -> Candidate profiles indexed by numeric ID for O(log n) average lookup
  *   AVL  -> Job listings indexed by minSalary for guaranteed O(log n) range queries
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class TreeStructures {
 

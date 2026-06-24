@@ -16,7 +16,7 @@ import java.util.*;
  *   Topological Sort -> Skill learning prerequisites sequence.
  *   SCC (Kosaraju)   -> Strongly connected skill domains (clusters of mutual prerequisites).
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class GraphTraversals {
 

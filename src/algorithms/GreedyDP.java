@@ -11,7 +11,7 @@ import java.util.*;
  * and Dynamic Programming algorithms (0/1 Knapsack, LCS, LIS, Edit Distance, Matrix Chain)
  * for the JobMatch Intelligent Recruitment System.
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class GreedyDP {
 

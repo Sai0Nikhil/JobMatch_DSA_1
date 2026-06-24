@@ -1,13 +1,8 @@
 @echo off
 title JobMatch - Intelligent Recruitment System
-color 0A
 echo.
 echo  ╔═══════════════════════════════════════════════════════════════╗
 echo  ║         JOBMATCH - Intelligent Job Recruitment System        ║
-echo  ║                                                               ║
-echo  ║   Team:  2500030259 - KONDAVETI GURUCHARAN                   ║
-echo  ║          2500030370 - SHAIK MASTAN SAHEB                     ║
-echo  ║          2500030215 - NALLURI RUSHMANTH                      ║
 echo  ╚═══════════════════════════════════════════════════════════════╝
 echo.
 

@@ -14,7 +14,7 @@ import java.util.*;
  *   Candidate Ranking -> Sorting candidates based on matching score descending.
  *   Analytics         -> Sorting salary expectations or years of experience.
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class SortingAlgorithms {
 

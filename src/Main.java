@@ -43,10 +43,6 @@ public class Main {
         System.out.println("  ╔══════════════════════════════════════════════════════════════╗");
         System.out.println("  ║        JOBMATCH – Intelligent Job Recruitment System         ║");
         System.out.println("  ║                  DSA Project – 2025-2026                    ║");
-        System.out.println("  ╠══════════════════════════════════════════════════════════════╣");
-        System.out.println("  ║  2500030259 – KONDAVETI GURUCHARAN                          ║");
-        System.out.println("  ║  2500030370 – SHAIK MASTAN SAHEB                            ║");
-        System.out.println("  ║  2500030215 – NALLURI RUSHMANTH                             ║");
         System.out.println("  ╚══════════════════════════════════════════════════════════════╝");
         System.out.println();
     }
@@ -351,34 +347,34 @@ public class Main {
         while (true) {
             System.out.println("\n  ╔══════════════════════════════════════════════════════╗");
             System.out.println("  ║              DSA MODULES  (All 6 COs)                ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO1 – BST & AVL Trees                               ║");
             System.out.println("  ║    1.  BST Operations (Candidate Index)              ║");
             System.out.println("  ║    2.  AVL Tree Operations (Job Salary Index)        ║");
             System.out.println("  ║    3.  BST vs AVL Comparison                         ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO2 – Multi-Way Trees & Range Queries               ║");
             System.out.println("  ║    4.  B-Tree Demo                                   ║");
             System.out.println("  ║    5.  B+ Tree Demo                                  ║");
             System.out.println("  ║    6.  Segment Tree (Salary Range Analytics)         ║");
             System.out.println("  ║    7.  Fenwick Tree / BIT (Application Counts)       ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO3 – Graph Traversals & MST                        ║");
             System.out.println("  ║    8.  BFS & DFS on Skill Network                   ║");
             System.out.println("  ║    9.  MST: Kruskal & Prim                           ║");
             System.out.println("  ║   10.  Topological Sort (Skill Prerequisites)        ║");
             System.out.println("  ║   11.  SCC – Kosaraju's Algorithm                   ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO4 – Shortest Path Algorithms                      ║");
             System.out.println("  ║   12.  Dijkstra – Career Path Finder                ║");
             System.out.println("  ║   13.  Bellman-Ford – Negative Weights              ║");
             System.out.println("  ║   14.  Floyd-Warshall – All-Pairs Paths             ║");
             System.out.println("  ║   15.  Algorithm Comparison (Dijkstra/BF/FW)        ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO5 – Sorting Algorithms & Benchmarking             ║");
             System.out.println("  ║   16.  Sorting Demo & Candidate Ranking              ║");
             System.out.println("  ║   17.  Full Sorting Benchmark                        ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
+            System.out.println("  ╚══════════════════════════════════════════════════════╝");
             System.out.println("  ║  CO6 – Greedy & Dynamic Programming                  ║");
             System.out.println("  ║   18.  Activity Selection (Interview Scheduling)     ║");
             System.out.println("  ║   19.  Fractional Knapsack (Resume Optimization)     ║");
@@ -390,9 +386,8 @@ public class Main {
             System.out.println("  ║   25.  Edit Distance (Fuzzy Skill Matching)          ║");
             System.out.println("  ║   26.  Matrix Chain Multiplication                   ║");
             System.out.println("  ║   27.  Greedy vs DP Comparison                       ║");
-            System.out.println("  ╠══════════════════════════════════════════════════════╣");
-            System.out.println("  ║    0.  Back to Main Menu                             ║");
             System.out.println("  ╚══════════════════════════════════════════════════════╝");
+            System.out.println("  ║    0.  Back to Main Menu                             ║");
             System.out.print("  Choice: ");
             int ch = readInt();
             switch (ch) {

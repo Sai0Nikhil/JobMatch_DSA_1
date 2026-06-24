@@ -12,7 +12,7 @@ import java.util.*;
  *   Bellman-Ford   -> Transition paths with skill synergy discounts (negative edge weights).
  *   Floyd-Warshall -> All-pairs shortest path transition map between all skills.
  *
- * Team: 2500030259-Gurucharan | 2500030370-Mastan | 2500030215-Rushmanth
+
  */
 public class ShortestPaths {
 
